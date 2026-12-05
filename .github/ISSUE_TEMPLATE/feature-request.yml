@@ -1,0 +1,24 @@
+name: Feature request / Təklif
+description: Suggest an improvement to LUNASOFT ERP
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do in your business, and what makes it hard today? You can write in Azerbaijani.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution / Təklif olunan həll
+      description: How would you like it to work? Screens, documents or device models help.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives / Alternativlər
+      description: Workarounds you use today, or other programs that do this well.

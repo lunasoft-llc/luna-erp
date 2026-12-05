@@ -1,0 +1,75 @@
+name: Bug report / Xəta bildirişi
+description: Something in LUNASOFT ERP does not work as expected
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. You can write in Azerbaijani or English.
+        Please report security vulnerabilities privately instead (see SECURITY.md).
+        Never paste passwords, license keys, connection strings or customer data.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / Nə baş verdi?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce / Necə təkrarlamaq olar?
+      description: The screen, the document and the steps that show the problem.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / Versiya
+      placeholder: "1.4.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode / Rejim
+      options:
+        - Standalone
+        - Server
+        - Client
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database / Baza
+      options:
+        - SQLite
+        - PostgreSQL
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Bölmə
+      multiple: true
+      options:
+        - POS / Kassa
+        - Restaurant / Restoran
+        - Fiscal device / Fiskal kassa
+        - Printing and scales / Çap və tərəzi
+        - Inventory / Anbar
+        - Purchasing / Satınalma
+        - Sales / Satış
+        - Accounting and tax / Mühasibat və vergi
+        - Debts / Borclar
+        - CRM
+        - HR / Kadrlar
+        - Production / İstehsalat
+        - AILA
+        - Installer, updates, license / Quraşdırma, yeniləmə, lisenziya
+        - Other / Digər
+  - type: input
+    id: device
+    attributes:
+      label: Fiscal device or printer model / Cihaz modeli
+      description: Only if the problem involves a device.

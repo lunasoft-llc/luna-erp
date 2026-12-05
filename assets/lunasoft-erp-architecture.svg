@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="LUNASOFT ERP deployment: one server runs the API, web app, database and background jobs; POS client computers open the server in a browser over HTTPS on the local network; fiscal cash registers, receipt printers and scales connect to the POS">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="440" rx="20" fill="#0b0f19"/>
+  <g font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="60" y="56" font-size="15" font-weight="600" letter-spacing="2" fill="#64748b">SERVER (OR STANDALONE PC)</text>
+    <rect x="60" y="76" width="420" height="304" rx="14" fill="#111827" stroke="#5266cc" stroke-width="1.5"/>
+    <g font-size="16" fill="#e2e8f0">
+      <text x="84" y="110" font-size="19" font-weight="700" fill="#f8fafc">LUNASOFT ERP</text>
+      <text x="84" y="134" font-size="14" fill="#94a3b8">Windows service, self-contained, no .NET install needed</text>
+      <rect x="84" y="152" width="372" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="102" y="178">Sales · Purchase · Inventory · Production</text>
+      <rect x="84" y="202" width="372" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="102" y="228">Accounting · Finance · Debts · HR · CRM</text>
+      <rect x="84" y="252" width="372" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="102" y="278">SQLite or PostgreSQL · daily backups</text>
+      <rect x="84" y="302" width="372" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="102" y="328">Reports · AILA assistant · notifications</text>
+    </g>
+
+    <text x="600" y="56" font-size="15" font-weight="600" letter-spacing="2" fill="#64748b">POS CLIENTS</text>
+    <g font-size="17" fill="#e2e8f0">
+      <rect x="600" y="76" width="280" height="88" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="620" y="106" font-weight="600">Cash desk 1</text>
+      <text x="620" y="130" font-size="14" fill="#94a3b8">Browser terminal, own warehouse</text>
+      <text x="620" y="150" font-size="14" fill="#94a3b8">and fiscal device</text>
+      <rect x="600" y="184" width="280" height="88" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="620" y="214" font-weight="600">Cash desk 2 · restaurant</text>
+      <text x="620" y="238" font-size="14" fill="#94a3b8">Tables, kitchen and bar printers</text>
+      <rect x="600" y="292" width="280" height="88" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="620" y="322" font-weight="600">Back office</text>
+      <text x="620" y="346" font-size="14" fill="#94a3b8">Accountants and managers</text>
+    </g>
+
+    <text x="1000" y="56" font-size="15" font-weight="600" letter-spacing="2" fill="#64748b">DEVICES</text>
+    <g font-size="17" fill="#e2e8f0">
+      <rect x="1000" y="76" width="220" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="1020" y="104" font-weight="600">Fiscal registers</text>
+      <text x="1020" y="126" font-size="14" fill="#94a3b8">AzSmart · Caspos · Omni</text>
+      <rect x="1000" y="156" width="220" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="1020" y="184" font-weight="600">Receipt printers</text>
+      <text x="1020" y="206" font-size="14" fill="#94a3b8">Browser or print agent</text>
+      <rect x="1000" y="236" width="220" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="1020" y="264" font-weight="600">Scales</text>
+      <text x="1020" y="286" font-size="14" fill="#94a3b8">CAS PLU · Rongta</text>
+      <rect x="1000" y="316" width="220" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="1020" y="344" font-weight="600">Barcode scanners</text>
+      <text x="1020" y="366" font-size="14" fill="#94a3b8">Weighted barcodes</text>
+    </g>
+
+    <g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M480 120H590"/>
+      <path d="M480 228H590"/>
+      <path d="M480 336H590"/>
+      <path d="M940 108H990"/>
+      <path d="M940 188H990"/>
+      <path d="M940 268H990"/>
+      <path d="M940 348H990"/>
+    </g>
+    <g stroke="#64748b" stroke-width="2" fill="none">
+      <path d="M880 120H940"/>
+      <path d="M880 228H940"/>
+      <path d="M940 108V348"/>
+    </g>
+    <text x="535" y="404" font-size="14" text-anchor="middle" fill="#7b8ce0">HTTPS on the local network · sales continue offline</text>
+  </g>
+</svg>

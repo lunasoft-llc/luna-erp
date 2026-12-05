@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="LUNASOFT ERP: sales, POS, inventory, accounting and HR for businesses in Azerbaijan">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1a2233" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0f19" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#0b0f19" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0b0f19" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="#0b0f19"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#fade)"/>
+  <rect x="0" y="0" width="8" height="360" rx="4" fill="#5266cc"/>
+
+  <g font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="72" y="98" font-size="17" font-weight="600" letter-spacing="3" fill="#7b8ce0">LUNASOFT BUSINESS SYSTEMS</text>
+    <text x="70" y="168" font-size="72" font-weight="700" fill="#f8fafc">LUNASOFT ERP</text>
+    <text x="72" y="214" font-size="26" fill="#cbd5e1">Sales · POS · Inventory · Accounting · HR</text>
+
+    <g font-size="17" fill="#e2e8f0">
+      <rect x="72" y="250" width="132" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="138" y="275" text-anchor="middle">Fiscal POS</text>
+      <rect x="216" y="250" width="108" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="270" y="275" text-anchor="middle">e-qaimə</text>
+      <rect x="336" y="250" width="148" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="410" y="275" text-anchor="middle">Offline sales</text>
+      <rect x="496" y="250" width="160" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="576" y="275" text-anchor="middle">AILA assistant</text>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif">
+    <rect x="780" y="56" width="440" height="248" rx="14" fill="#111827" stroke="#263043"/>
+    <text x="808" y="96" fill="#64748b" font-size="15" letter-spacing="1">TODAY</text>
+    <text x="1192" y="96" fill="#64748b" font-size="15" letter-spacing="1" text-anchor="end">AZN</text>
+    <line x1="808" y1="110" x2="1192" y2="110" stroke="#263043"/>
+
+    <g font-size="18" fill="#e2e8f0">
+      <text x="808" y="142">Sales</text>
+      <text x="1192" y="142" text-anchor="end" fill="#f8fafc" font-weight="600">12 480.50</text>
+      <text x="808" y="174">Receipts printed</text>
+      <text x="1192" y="174" text-anchor="end" fill="#f8fafc" font-weight="600">316</text>
+      <text x="808" y="206">Low stock items</text>
+      <text x="1192" y="206" text-anchor="end" fill="#f59e0b" font-weight="600">7</text>
+      <text x="808" y="238">Customer debts</text>
+      <text x="1192" y="238" text-anchor="end" fill="#f8fafc" font-weight="600">3 240.00</text>
+    </g>
+    <g fill="#5266cc" opacity="0.85">
+      <rect x="808" y="274" width="34" height="14" rx="3"/>
+      <rect x="850" y="270" width="34" height="18" rx="3"/>
+      <rect x="892" y="266" width="34" height="22" rx="3"/>
+      <rect x="934" y="272" width="34" height="16" rx="3"/>
+      <rect x="976" y="264" width="34" height="24" rx="3"/>
+      <rect x="1018" y="260" width="34" height="28" rx="3"/>
+      <rect x="1060" y="268" width="34" height="20" rx="3"/>
+    </g>
+  </g>
+</svg>

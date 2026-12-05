@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/lunasoft-llc/luna-erp/security/advisories/new
+    about: Please report security problems privately, not as an issue.
+  - name: Licensing, sales and support
+    url: https://lunasoft.az/en/products/lunasoft-erp
+    about: Licenses, packages and commercial support.
